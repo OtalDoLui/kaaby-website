@@ -7,7 +7,7 @@ import {
   CalendarCheck2
 } from 'lucide-react'
 
-const APP_URL = 'https://kaaby.vercel.app'
+const APP_URL = 'https://app.kaaby.com.br'
 const CONTACT_EMAIL = 'irvynlabs@gmail.com'
 const RESPONSIBLE_NAME = 'Luiz Calebe De Lima Ferreira Moura'
 
